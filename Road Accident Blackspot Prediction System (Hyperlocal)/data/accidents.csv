@@ -1,0 +1,31 @@
+timestamp,lat,lng,location,traffic_speed,weather,road_type,accidents_count,severity
+2024-01-01 07:20:00,18.7475,73.6370,PCU Main Gate Sate Maval,28,Clear,Urban,1,2
+2024-01-01 08:45:00,18.7482,73.6362,PCU Campus Approach Road,32,Rain,Urban,2,3
+2024-01-01 18:30:00,18.7468,73.6384,PCU Bus Stop Area,35,Rain,Urban,2,3
+2024-01-01 22:15:00,18.7459,73.6355,Sate Village Road near PCU,50,Fog,Urban,3,4
+2024-01-02 06:40:00,18.7505,73.6395,Vadgaon Maval Link Road,58,Clear,Urban,2,3
+2024-01-02 09:10:00,18.7520,73.6412,Vadgaon Maval Main Chowk,34,Clear,Urban,1,2
+2024-01-02 13:25:00,18.7448,73.6338,Sate Internal Road Curve,42,Rain,Urban,2,3
+2024-01-02 19:05:00,18.7418,73.6315,Sate Junction near Maval Road,55,Rain,Urban,3,4
+2024-01-03 00:50:00,18.7600,73.6238,Old Mumbai Pune Highway Sate Phata,78,Fog,Highway,4,5
+2024-01-03 07:55:00,18.7471,73.6376,PCU East Entrance Road,30,Clear,Urban,1,2
+2024-01-03 11:10:00,18.7494,73.6358,PCU Parking Exit Road,25,Clear,Urban,0,1
+2024-01-03 16:40:00,18.7588,73.6280,Sate Phata Road,65,Rain,Highway,3,5
+2024-01-03 21:25:00,18.7442,73.6324,Sate Village Road Bend,52,Fog,Urban,3,4
+2024-01-04 05:35:00,18.7645,73.6210,Maval Highway Service Road,82,Fog,Highway,4,5
+2024-01-04 08:20:00,18.7486,73.6364,PCU Hostel Road,26,Clear,Urban,1,1
+2024-01-04 12:50:00,18.7460,73.6315,Sate Residential Lane,22,Clear,Urban,0,1
+2024-01-04 18:15:00,18.7568,73.6299,Sate Maval Road Bend,55,Rain,Urban,3,4
+2024-01-04 23:05:00,18.7625,73.6248,Old Highway Entry near Sate,74,Rain,Highway,4,5
+2024-01-05 07:30:00,18.7478,73.6372,PCU Main Gate Morning Traffic,36,Clear,Urban,1,2
+2024-01-05 10:45:00,18.7544,73.6420,Vadgaon College Road,40,Clear,Urban,1,2
+2024-01-05 15:30:00,18.7594,73.6274,Sate Gram Panchayat Road,30,Rain,Urban,2,3
+2024-01-05 20:10:00,18.7638,73.6225,Maval Highway Merge Point,70,Fog,Highway,4,5
+2024-01-06 06:15:00,18.7452,73.6331,Sate School Road,26,Fog,Urban,1,2
+2024-01-06 09:40:00,18.7517,73.6388,Vadgaon Maval Main Road,42,Rain,Urban,2,3
+2024-01-06 17:55:00,18.7576,73.6269,Sate Junction West,50,Rain,Urban,3,4
+2024-01-06 22:20:00,18.7652,73.6217,Old Mumbai Pune Highway Curve,86,Fog,Highway,5,5
+2024-01-07 08:05:00,18.7468,73.6378,PCU Campus Turn,33,Clear,Urban,1,2
+2024-01-07 13:35:00,18.7520,73.6408,Vadgaon Bazaar Road,29,Clear,Urban,2,2
+2024-01-07 18:50:00,18.7588,73.6280,Sate Bus Stop Road,44,Rain,Urban,3,4
+2024-01-07 23:40:00,18.7648,73.6230,Maval Bypass Road,80,Fog,Highway,4,5
